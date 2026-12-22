@@ -1,0 +1,28 @@
+/* Modern Office Hero Section with Dark Blue Overlay */
+.hero-section {
+  position: relative;
+  background: linear-gradient(
+      90deg,
+      rgba(15, 23, 42, 0.72) 0%,
+      rgba(30, 58, 138, 0.78) 50%,
+      rgba(15, 23, 42, 0.85) 100%
+    ),
+    url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  padding: 5.5rem 0;
+  overflow: hidden;
+}
+
+.hero-quote-text {
+  font-family: "Georgia", "Brush Script MT", cursive, serif;
+  font-style: italic;
+  font-size: 1.85rem;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.92);
+  transform: rotate(-4deg);
+  text-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  user-select: none;
+}

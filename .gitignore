@@ -1,0 +1,19 @@
+# Python / FastAPI
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+.env
+backend/.env
+uploads/
+backend/uploads/
+
+# React / Node
+node_modules/
+frontend/node_modules/
+dist/
+build/
+
+# VS Code / OS
+.vscode/
+.DS_Store
